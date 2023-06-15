@@ -7,7 +7,23 @@ The file !CppTester is sorted to the top of a folder due to the higher ASCII val
 ## User input 
 
 * Minimize input process
-* Automated file detection
+* Automated file detection (both testcases and the cpp files)
 * Removal of the need for users to manually specify file locations and names
 
---to be update--
+## Program output -- result shown in terminal
+* Show the user which c++ files are being tested<br>
+-> so that user can remove unwanted files
+* Tell the user which testcases are passed/failed<br>
+-> user can remove unwanted testcases<br>
+-> and most importantly, show the result of the testing
+* `Done` showing that the program is finished testing
+-> so that the user won't stop the program while it is running
+
+**All files are shown in PATHS instead of NAMES**<br>
+-> so that user can locate the files better<br>
+-> solve the problem that 2 files are sharing the same name
+
+
+
+
+--updating--
