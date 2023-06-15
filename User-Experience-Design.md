@@ -17,7 +17,7 @@ That is the result shown in terminal
 * Tell the user which testcases are passed/failed<br>
 -> user can remove unwanted testcases<br>
 -> and most importantly, show the result of the testing
-* `Finish testing` showing that the program is finished testing
+* `Finish testing` showing that the program is finished testing<br>
 -> so that the user won't stop the program while it is running
 
 **All files are shown in PATHS instead of NAMES**<br>
