@@ -10,7 +10,8 @@ The file !CppTester is sorted to the top of a folder due to the higher ASCII val
 * Automated file detection (both testcases and the cpp files)
 * Removal of the need for users to manually specify file locations and names
 
-## Program output -- result shown in terminal
+## Program output
+That is the result shown in terminal
 * Show the user which c++ files are being tested<br>
 -> so that user can remove unwanted files
 * Tell the user which testcases are passed/failed<br>
